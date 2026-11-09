@@ -22,15 +22,13 @@
 
 🐧 Exploring Linux system administration, networking, and command-line tools in a local lab environment.
 
-🛡️ Practising network analysis with **Wireshark and Nmap** in authorised environments.
-
 ⚙️ Interested in **secure coding, OWASP security practices, Docker, CI/CD, GitHub Actions, and cloud security**.
 
 📚 Building a hands-on cybersecurity learning portfolio through practical labs, technical documentation, and security reports.
 
 🚀 My goal is to develop secure, reliable applications and integrate security throughout the software development lifecycle.
 
-🤝 Open to collaborating on software engineering, cybersecurity, and open-source projects.
+🤝 Open to collaborating on software engineering, and open-source projects.
 
 🧩 Fun fact: I genuinely enjoy **debugging, problem-solving, and figuring out why things break!**
 
@@ -41,14 +39,6 @@
 | 🖥️ Frontend | ⚙️ Backend | 🗄️ Databases | 🔐 Security & DevOps |
 |---|---|---|---|
 | ![](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap) | ![](https://skillicons.dev/icons?i=java,spring,nodejs,express,python,php,nestjs) | ![](https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis) | ![](https://skillicons.dev/icons?i=linux,docker,aws,git,github,bash) |
-
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/saubhagya02-bit/cybersecurity-learning-portfolio/main/assets/cybersecurity-learning.png"
-       alt="Cybersecurity Learning Dashboard"
-       width="100%">
-</p>
 
 ---
 
