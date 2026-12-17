@@ -12,7 +12,7 @@
 
 ## 🎓 About Me
 
-💻 Software Engineering undergraduate passionate about **Full-Stack Development,DevOps and Cybersecurity**.
+💻 Software Engineering undergraduate passionate about **Full-Stack Development, AI/ML, DevOps and Cybersecurity**.
 
 🌐 Building modern web applications using **React, JavaScript/TypeScript, Node.js, Express, and Spring Boot**.
 
